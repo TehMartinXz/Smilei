@@ -34,3 +34,7 @@ exec_script.sh.*
 tables/*
 *.stats*
 .venv*
+
+
+
+vega3/results
