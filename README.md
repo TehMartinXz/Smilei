@@ -1,5 +1,7 @@
 # vega3 — Simulaciones PIC de la fuente del EMP en VEGA-3
 
+Nota: Todos los archivos específicos del proyecto de VEGA-3 están en la carpeta vega3, el resto son archivos por defecto de Smilei.
+
 Simulaciones de la interacción del láser VEGA-3 (CLPU) con un blanco de aluminio de 7 µm,
 para estudiar la fuente del pulso electromagnético (EMP) medido en el experimento.
 
@@ -17,7 +19,7 @@ Un cuarto paso corre un **estudio de sensibilidad**: cuánto cambian los resulta
 varían, uno a la vez, los datos de entrada que no vienen del experimento (polarización,
 intensidad, preplasma, ancho del blanco...).
 
-> Todos los comandos se ejecutan **desde la raíz del repositorio de Smilei** (la carpeta que contiene `vega3/`).
+> Todos los comandos se ejecutan **desde la raíz del repositorio de Smilei** (la carpeta que contiene `vega3/` - La principal de este repositorio).
 
 ---
 
